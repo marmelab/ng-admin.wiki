@@ -1,7 +1,6 @@
 Welcome to the ng-admin wiki!
 
-
-## Dokumentation
+## Documentation
 
 * [Main](../blob/master/README.md)
     * [API-mapping](../blob/master/doc/API-mapping.md)
